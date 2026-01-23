@@ -1,0 +1,7 @@
+Dataset Download Link
+
+
+
+Tuberculosis
+
+https://www.kaggle.com/datasets/tawsifurrahman/tuberculosis-tb-chest-xray-dataset?resource=download
